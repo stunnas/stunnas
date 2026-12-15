@@ -6,6 +6,7 @@
 
 Building software, engineering the tools behind it, and exploring what's possible with AI.
 
+<!-- shields.io no longer has the LinkedIn logo, so it's embedded in the badge URL. -->
 <a href="https://www.linkedin.com/in/calbritton/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjV2MTRIMnpNNC4yIDEuNWEyLjYgMi42IDAgMSAxIDAgNS4yIDIuNiAyLjYgMCAwIDEgMC01LjJ6TTkgOGg0LjN2MS45Yy44LTEuMyAyLjItMi4yIDQuMi0yLjIgNCAwIDQuOSAyLjYgNC45IDYuMVYyMmgtNC41di03LjNjMC0xLjgtLjMtMy4yLTIuMS0zLjJzLTIuMyAxLjQtMi4zIDMuMVYyMkg5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
 <a href="https://caa-v2.vercel.app"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="mailto:caa.develops@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -88,7 +89,7 @@ Outside of work, I'm an independent developer with interests across AI, full-sta
 
 ## 🧪 More projects
 
-What I'm working on behind the scenes. I'll link each one when it's ready for release.
+What I'm working on behind the scenes, and what's next. I'll link each one when it's ready for release.
 
 <table>
   <tr>
@@ -118,12 +119,12 @@ What I'm working on behind the scenes. I'll link each one when it's ready for re
   <tr>
     <td width="50%" valign="top">
       <h3>🎧 Creative web</h3>
-      <p>Rebuilding my earlier audio visualizer and animated type experiments as new tools.</p>
+      <p>A rebuild of my earlier audio visualizer and animated type experiments as new tools.</p>
       <p><img src="https://img.shields.io/badge/status-planned-57606A?style=flat-square" alt="status: planned"></p>
     </td>
     <td width="50%" valign="top">
       <h3>🗂️ Personal portfolio</h3>
-      <p>A full redesign, with project showcases and case studies.</p>
+      <p>A full redesign of my current site, with project showcases and case studies.</p>
       <p><img src="https://img.shields.io/badge/status-planned-57606A?style=flat-square" alt="status: planned"></p>
     </td>
   </tr>
