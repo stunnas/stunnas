@@ -20,7 +20,7 @@ By day I build and integrate enterprise software at Tryon Solutions. On my own t
   </picture>
 </a>
 
-<sub>Counted daily by [Tallied](https://github.com/stunnas/tallied), which I built. Most of my work is in private repos, so it's counted here but not named.</sub>
+<sub>Counted daily by [Tallied](https://github.com/stunnas/tallied), which I built. Most of my work is in private repos; the cards count it without naming the repos.</sub>
 
 ## What I'm building
 
@@ -28,7 +28,7 @@ By day I build and integrate enterprise software at Tryon Solutions. On my own t
 | :--- | :--- | :--- | :--- |
 | [**Tallied**](https://github.com/stunnas/tallied) | Self-hosted GitHub stats: profile cards, a dashboard and a data file, made by a GitHub Action in your own account. Private work counts without being named. | TypeScript, Bun, React | Public, pre-release |
 | [**Tailnet Desk**](https://github.com/stunnas/tailnet-desk) | Beginner-friendly guides and scripts for reaching your own computers from anywhere with RustDesk over Tailscale, with nothing opened to the internet. | PowerShell, Bash | Public |
-| **Sillplate** | A Claude Code plugin that sets up an Obsidian vault, interviews you about how you work, and reviews changes before every PR. | TypeScript, Bun | Private, in development |
+| **Sillplate** | A Claude Code plugin that sets up an Obsidian vault, interviews you about how you work, and helps review changes before a PR. | TypeScript, Bun | Private, in development |
 | **Railkin** | My customized fork of the YASB status bar for Windows, with workspaces, window snapping and snapshots, and a dock. | Python, Rust | Private, in development |
 | **Aylet Studios** | My Roblox studio: a game framework, a shared asset library and the tooling behind them. | Luau | Private, in development |
 
