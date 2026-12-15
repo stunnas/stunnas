@@ -1,28 +1,18 @@
+<div align="center">
+
 # Hey, I'm Chase 👋
 
-**Solutions Engineer · Independent Software Developer · MBA Candidate**
+### Solutions Engineer · Independent Software Developer · MBA Candidate
 
 Building software, engineering the tools behind it, and exploring what's possible with AI.
 
-[LinkedIn](https://www.linkedin.com/in/calbritton/) · [Email](mailto:caa.develops@gmail.com) · [Live stats dashboard](https://stunnas.github.io/stats/dashboard/)
+<a href="https://www.linkedin.com/in/calbritton/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjV2MTRIMnpNNC4yIDEuNWEyLjYgMi42IDAgMSAxIDAgNS4yIDIuNiAyLjYgMCAwIDEgMC01LjJ6TTkgOGg0LjN2MS45Yy44LTEuMyAyLjItMi4yIDQuMi0yLjIgNCAwIDQuOSAyLjYgNC45IDYuMVYyMmgtNC41di03LjNjMC0xLjgtLjMtMy4yLTIuMS0zLjJzLTIuMyAxLjQtMi4zIDMuMVYyMkg5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+<a href="mailto:caa.develops@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://stunnas.github.io/stats/dashboard/"><img src="https://img.shields.io/badge/Live%20stats-5B63D6?style=for-the-badge&logo=githubactions&logoColor=white" alt="Live stats"></a>
 
-<a href="https://stunnas.github.io/stats/dashboard/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://stunnas.github.io/stats/cards/profile-narrow.svg">
-    <img src="https://stunnas.github.io/stats/cards/profile.svg" alt="My past year on GitHub: commits, pull requests merged, current streak, top languages and trophies, updated daily">
-  </picture>
-</a>
+<img src="https://komarev.com/ghpvc/?username=stunnas&style=flat-square&color=5b63d6" alt="Profile views">
 
-<br>
-
-<a href="https://stunnas.github.io/stats/dashboard/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://stunnas.github.io/stats/cards/activity-narrow.svg">
-    <img src="https://stunnas.github.io/stats/cards/activity.svg" alt="My past year of activity as tally marks, one for each active day, with my current and longest streaks, updated daily">
-  </picture>
-</a>
-
-<sub>Counted daily by [Tallied](https://github.com/stunnas/tallied), which I built. Most of my work is in private repos; the cards count it without naming the repos.</sub>
+</div>
 
 ## 👨‍💻 About me
 
@@ -34,6 +24,80 @@ Outside of work, I'm an independent developer with interests across AI, full-sta
 - 💻 B.S. in Computer Science, with minors in Game Design and Data Science
 - 🌎 International enterprise software implementation experience
 
+## 📊 My year on GitHub
+
+<div align="center">
+
+<p>
+<a href="https://stunnas.github.io/stats/dashboard/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://stunnas.github.io/stats/cards/profile-narrow.svg">
+    <img src="https://stunnas.github.io/stats/cards/profile.svg" alt="My past year on GitHub: commits, pull requests merged, current streak, top languages and trophies, updated daily">
+  </picture>
+</a>
+</p>
+<p>
+<a href="https://stunnas.github.io/stats/dashboard/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://stunnas.github.io/stats/cards/activity-narrow.svg">
+    <img src="https://stunnas.github.io/stats/cards/activity.svg" alt="My past year of activity as tally marks, one for each active day, with my current and longest streaks, updated daily">
+  </picture>
+</a>
+</p>
+
+<sub>Counted daily by <a href="https://github.com/stunnas/tallied">Tallied</a>, which I built. Most of my work is in private repos; the cards count it without naming the repos.</sub>
+
+</div>
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/stunnas/tallied">Tallied</a></h3>
+      <p>Self-hosted GitHub stats: profile cards, a dashboard and a data file, made by a GitHub Action in your own account. Private work counts without being named. It makes the cards above.</p>
+      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Bun-14151A?style=flat-square&logo=bun&logoColor=white" alt="Bun"> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React"></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/stunnas/tailnet-desk">Tailnet Desk</a></h3>
+      <p>Beginner-friendly guides and scripts for reaching your own computers from anywhere with RustDesk over Tailscale, with nothing opened to the internet.</p>
+      <p><img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell"> <img src="https://img.shields.io/badge/Bash-3E7A1E?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://store.steampowered.com/app/2796590/Introspection/">Introspection</a></h3>
+      <p>A published 3D top-down bullet-hell action game, with boss battles and a story. I worked mainly on UI design and development, with a team, in under four months.</p>
+      <p><img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity"> <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square" alt="C#"> <img src="https://img.shields.io/badge/Steam-1B2838?style=flat-square&logo=steam&logoColor=white" alt="Steam"></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/stunnas/discord-bot-template">Discord Bot Template</a></h3>
+      <p>A starting point for Discord bots: slash commands, central interaction handling, logging, permission helpers and a live status panel.</p>
+      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Bun-14151A?style=flat-square&logo=bun&logoColor=white" alt="Bun"> <img src="https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord.js"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/stunnas/achu">Achu</a></h3>
+      <p>My fork of an open-source desktop app for beautifying screenshots, which I moved from npm to Bun, build scripts and CI included.</p>
+      <p><img src="https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&logo=electron&logoColor=white" alt="Electron"> <img src="https://img.shields.io/badge/Bun-14151A?style=flat-square&logo=bun&logoColor=white" alt="Bun"></p>
+    </td>
+  </tr>
+</table>
+
+## 🧪 More projects
+
+In development and not public yet. I'll link them as they're ready for release.
+
+| Project | What it is | Stack or stage |
+| :--- | :--- | :--- |
+| **Sillplate** | A Claude Code plugin that sets up an Obsidian vault, interviews you about how you work, and helps review changes before a PR. | TypeScript, Bun |
+| **Railkin** | My customized fork of the YASB status bar for Windows, with workspaces, window snapping and snapshots, and a dock. | Python, Rust |
+| **Aylet Studios** | My Roblox studio: a game framework, a shared asset library, the tooling behind them, and unreleased games. | Luau |
+| **RoLayer** | A web platform for managing Roblox games. | Early stage |
+| **Creative web** | Next up: rebuilding my earlier audio visualizer and animated type experiments as new tools. | Planned |
+| **Personal portfolio** | A full redesign, with project showcases and case studies. | Planned |
+
 ## 🔭 Focus areas
 
 - **Agentic AI:** specialized agents, context-aware workflows and AI-assisted software engineering.
@@ -44,47 +108,28 @@ Outside of work, I'm an independent developer with interests across AI, full-sta
 - **Product design:** design systems, prototyping and intentional user experiences.
 - **Game development:** gameplay systems, reusable frameworks and production tooling.
 
-## 🚀 Featured projects
-
-| Project | What it is | Built with | Status |
-| :--- | :--- | :--- | :--- |
-| [**Tallied**](https://github.com/stunnas/tallied) | Self-hosted GitHub stats: profile cards, a dashboard and a data file, made by a GitHub Action in your own account. Private work counts without being named. | TypeScript, Bun, React | Public, pre-release |
-| [**Tailnet Desk**](https://github.com/stunnas/tailnet-desk) | Beginner-friendly guides and scripts for reaching your own computers from anywhere with RustDesk over Tailscale, with nothing opened to the internet. | PowerShell, Bash | Public |
-| **Sillplate** | A Claude Code plugin that sets up an Obsidian vault, interviews you about how you work, and helps review changes before a PR. | TypeScript, Bun | Private, in development |
-| **Railkin** | My customized fork of the YASB status bar for Windows, with workspaces, window snapping and snapshots, and a dock. | Python, Rust | Private, in development |
-| **Aylet Studios** | My Roblox studio: a game framework, a shared asset library and the tooling behind them. | Luau | Private, in development |
-
-Private projects will be linked as they're ready for release.
-
-## 🧪 More projects
-
-| Project | What it is |
-| :--- | :--- |
-| [**Introspection**](https://store.steampowered.com/app/2796590/Introspection/) | A published 3D top-down bullet-hell action game on Steam, with boss battles and a story. I worked mainly on UI design and development, with a team, in under four months (Unity, C#). |
-| [**Discord Bot Template**](https://github.com/stunnas/discord-bot-template) | A starting point for Discord bots: slash commands, central interaction handling, logging, permission helpers and a live status panel (Bun, TypeScript). |
-| [**Achu**](https://github.com/stunnas/achu) | My fork of an open-source screenshot app, which I moved from npm to Bun, build scripts and CI included. |
-| **RoLayer** | An early-stage web platform for managing Roblox games. |
-| **Game projects** | Unreleased Roblox games exploring gameplay systems, animation, visual effects and UI. |
-| **Creative web** | Next up: rebuilding my earlier audio visualizer and animated type experiments as new tools. |
-| **Personal portfolio** | A full redesign is planned, with project showcases and case studies. |
-
 ## 🛠️ Tech stack
 
-**Languages**
+### Languages
 
 <img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,cpp,lua,swift,bash,powershell" alt="TypeScript, JavaScript, Python, Java, C#, C++, Lua, Swift, Bash, PowerShell">
 
-**Web and applications**
+### Web and applications
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,bun,electron,tauri,threejs" alt="React, Next.js, HTML, CSS, Tailwind, Node.js, Bun, Electron, Tauri, Three.js">
 
-**Infrastructure, data and automation**
+### Infrastructure, data and automation
 
 <img src="https://skillicons.dev/icons?i=linux,docker,postgres,mysql,mongodb,supabase,githubactions,postman" alt="Linux, Docker, PostgreSQL, MySQL, MongoDB, Supabase, GitHub Actions, Postman">
 
-**Design, games and tools**
+### Design, games and tools
 
 <img src="https://skillicons.dev/icons?i=git,github,bitbucket,obsidian,figma,ps,ai,pr,unity,unreal,robloxstudio" alt="Git, GitHub, Bitbucket, Obsidian, Figma, Photoshop, Illustrator, Premiere Pro, Unity, Unreal Engine, Roblox Studio">
 
-**AI:** Claude Code · Claude Design · MCP · AI agents · context engineering<br>
-**Enterprise:** Blue Yonder WMS · MOCA · SQL · REST APIs · systems integration · Jira · Confluence
+### AI and agentic development
+
+Claude Code · Claude Design · MCP · AI agents · context engineering
+
+### Enterprise
+
+Blue Yonder WMS · MOCA · SQL · REST APIs · systems integration · Jira · Confluence
