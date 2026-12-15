@@ -144,15 +144,15 @@ What I'm working on behind the scenes, and what's next. I'll link each one when 
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,cpp,lua,swift,bash,powershell" alt="TypeScript, JavaScript, Python, Java, C#, C++, Lua, Swift, Bash, PowerShell">
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,cpp,lua,rust,swift,bash,powershell" alt="TypeScript, JavaScript, Python, Java, C#, C++, Lua, Rust, Swift, Bash, PowerShell">
 
 ### Web and applications
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,bun,electron,tauri,threejs" alt="React, Next.js, HTML, CSS, Tailwind, Node.js, Bun, Electron, Tauri, Three.js">
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,bun,vite,electron,tauri,threejs" alt="React, Next.js, HTML, CSS, Tailwind, Node.js, Bun, Vite, Electron, Tauri, Three.js">
 
 ### Infrastructure, data and automation
 
-<img src="https://skillicons.dev/icons?i=linux,docker,postgres,mysql,mongodb,supabase,githubactions,postman" alt="Linux, Docker, PostgreSQL, MySQL, MongoDB, Supabase, GitHub Actions, Postman">
+<img src="https://skillicons.dev/icons?i=linux,docker,postgres,mysql,mongodb,supabase,cloudflare,workers,vercel,githubactions,postman" alt="Linux, Docker, PostgreSQL, MySQL, MongoDB, Supabase, Cloudflare, Cloudflare Workers, Vercel, GitHub Actions, Postman">
 
 ### Design, games and tools
 
@@ -160,8 +160,8 @@ What I'm working on behind the scenes, and what's next. I'll link each one when 
 
 ### AI and agentic development
 
-Claude Code · Claude Design · MCP · AI agents · context engineering
+<p><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Claude%20Design-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Design"> <img src="https://img.shields.io/badge/MCP-222222?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"></p>
 
 ### Enterprise
 
-Blue Yonder WMS · MOCA · SQL · REST APIs · systems integration · Jira · Confluence
+<p><img src="https://img.shields.io/badge/Blue%20Yonder%20WMS-005EB8?style=for-the-badge" alt="Blue Yonder WMS"> <img src="https://img.shields.io/badge/MOCA-005EB8?style=for-the-badge" alt="MOCA"> <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"></p>
