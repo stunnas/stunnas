@@ -2,7 +2,7 @@
 
 **Solutions Engineer · Independent Software Developer · MBA Candidate**
 
-By day I build and integrate enterprise software at Tryon Solutions. On my own time I make developer tools, AI-assisted workflows and games.
+Building software, engineering the tools behind it, and exploring what's possible with AI.
 
 [LinkedIn](https://www.linkedin.com/in/calbritton/) · [Email](mailto:caa.develops@gmail.com) · [Live stats dashboard](https://stunnas.github.io/stats/dashboard/)
 
@@ -13,6 +13,8 @@ By day I build and integrate enterprise software at Tryon Solutions. On my own t
   </picture>
 </a>
 
+<br>
+
 <a href="https://stunnas.github.io/stats/dashboard/">
   <picture>
     <source media="(max-width: 600px)" srcset="https://stunnas.github.io/stats/cards/activity-narrow.svg">
@@ -22,7 +24,28 @@ By day I build and integrate enterprise software at Tryon Solutions. On my own t
 
 <sub>Counted daily by [Tallied](https://github.com/stunnas/tallied), which I built. Most of my work is in private repos; the cards count it without naming the repos.</sub>
 
-## What I'm building
+## 👨‍💻 About me
+
+I'm a Solutions Engineer at Tryon Solutions, working across enterprise software development, systems integration, technical consulting and international implementations.
+
+Outside of work, I'm an independent developer with interests across AI, full-stack development, product design, infrastructure and games. I enjoy building products just as much as the systems, tools and workflows behind them, and I'm most interested in where technology, design and business meet.
+
+- 💼 Solutions Engineer @ Tryon Solutions
+- 🎓 MBA Candidate @ Elon University, May 2027
+- 💻 B.S. in Computer Science, with minors in Game Design and Data Science
+- 🌎 International enterprise software implementation experience
+
+## 🔭 Focus areas
+
+- **Agentic AI:** specialized agents, context-aware workflows and AI-assisted software engineering.
+- **Developer tooling:** reusable frameworks, plugins, engineering standards and automation.
+- **Knowledge management:** connecting structured knowledge with development workflows.
+- **Infrastructure and homelab:** private networking, self-hosted services and cross-platform automation.
+- **Web and application development:** full-stack apps, desktop utilities and interactive experiences.
+- **Product design:** design systems, prototyping and intentional user experiences.
+- **Game development:** gameplay systems, reusable frameworks and production tooling.
+
+## 🚀 Featured projects
 
 | Project | What it is | Built with | Status |
 | :--- | :--- | :--- | :--- |
@@ -32,14 +55,37 @@ By day I build and integrate enterprise software at Tryon Solutions. On my own t
 | **Railkin** | My customized fork of the YASB status bar for Windows, with workspaces, window snapping and snapshots, and a dock. | Python, Rust | Private, in development |
 | **Aylet Studios** | My Roblox studio: a game framework, a shared asset library and the tooling behind them. | Luau | Private, in development |
 
-**Also:** [Introspection](https://store.steampowered.com/app/2796590/Introspection/), a 3D bullet-hell action game on Steam that I did UI design and development for, built by a team in under four months (Unity, C#), and a [Discord bot template](https://github.com/stunnas/discord-bot-template) (Bun, TypeScript).
+Private projects will be linked as they're ready for release.
 
-## Tools I use
+## 🧪 More projects
 
-**Languages:** TypeScript, Python, Luau, C#, SQL, PowerShell, Bash<br>
-**Building with:** React, Next.js, Bun, Tailwind, Tauri, GitHub Actions, Claude Code<br>
-**At work:** Blue Yonder WMS, MOCA, REST APIs, systems integration
+| Project | What it is |
+| :--- | :--- |
+| [**Introspection**](https://store.steampowered.com/app/2796590/Introspection/) | A published 3D top-down bullet-hell action game on Steam, with boss battles and a story. I worked mainly on UI design and development, with a team, in under four months (Unity, C#). |
+| [**Discord Bot Template**](https://github.com/stunnas/discord-bot-template) | A starting point for Discord bots: slash commands, central interaction handling, logging, permission helpers and a live status panel (Bun, TypeScript). |
+| [**Achu**](https://github.com/stunnas/achu) | My fork of an open-source screenshot app, which I moved from npm to Bun, build scripts and CI included. |
+| **RoLayer** | An early-stage web platform for managing Roblox games. |
+| **Game projects** | Unreleased Roblox games exploring gameplay systems, animation, visual effects and UI. |
+| **Creative web** | Next up: rebuilding my earlier audio visualizer and animated type experiments as new tools. |
+| **Personal portfolio** | A full redesign, with project showcases and case studies. |
 
-## Background
+## 🛠️ Tech stack
 
-MBA candidate at Elon University (May 2027). B.S. in Computer Science, with minors in Game Design and Data Science.
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,cpp,lua,swift,bash,powershell" alt="TypeScript, JavaScript, Python, Java, C#, C++, Lua, Swift, Bash, PowerShell">
+
+**Web and applications**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,bun,electron,tauri,threejs" alt="React, Next.js, HTML, CSS, Tailwind, Node.js, Bun, Electron, Tauri, Three.js">
+
+**Infrastructure, data and automation**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,postgres,mysql,mongodb,supabase,githubactions,postman" alt="Linux, Docker, PostgreSQL, MySQL, MongoDB, Supabase, GitHub Actions, Postman">
+
+**Design, games and tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,bitbucket,obsidian,figma,ps,ai,pr,unity,unreal,robloxstudio" alt="Git, GitHub, Bitbucket, Obsidian, Figma, Photoshop, Illustrator, Premiere Pro, Unity, Unreal Engine, Roblox Studio">
+
+**AI:** Claude Code · Claude Design · MCP · AI agents · context engineering<br>
+**Enterprise:** Blue Yonder WMS · MOCA · SQL · REST APIs · systems integration · Jira · Confluence
