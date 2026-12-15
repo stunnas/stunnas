@@ -160,7 +160,7 @@ What I'm working on behind the scenes, and what's next. I'll link each one when 
 
 ### AI and agentic development
 
-<p><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claudecode&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Claude%20Design-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Design"> <img src="https://img.shields.io/badge/MCP-222222?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"></p>
+<p><img src="https://img.shields.io/badge/Claude%20Code-B4532F?style=for-the-badge&logo=claudecode&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Claude%20Design-B4532F?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Design"> <img src="https://img.shields.io/badge/MCP-222222?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"></p>
 
 ### Enterprise
 
