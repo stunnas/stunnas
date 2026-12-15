@@ -30,7 +30,6 @@ I'm a Solutions Engineer at Tryon Solutions, working across enterprise software 
 
 Outside of work, I'm an independent developer with interests across AI, full-stack development, product design, infrastructure and games. I enjoy building products just as much as the systems, tools and workflows behind them, and I'm most interested in where technology, design and business meet.
 
-- 💼 Solutions Engineer @ Tryon Solutions
 - 🎓 MBA Candidate @ Elon University, May 2027
 - 💻 B.S. in Computer Science, with minors in Game Design and Data Science
 - 🌎 International enterprise software implementation experience
@@ -67,7 +66,7 @@ Private projects will be linked as they're ready for release.
 | **RoLayer** | An early-stage web platform for managing Roblox games. |
 | **Game projects** | Unreleased Roblox games exploring gameplay systems, animation, visual effects and UI. |
 | **Creative web** | Next up: rebuilding my earlier audio visualizer and animated type experiments as new tools. |
-| **Personal portfolio** | A full redesign, with project showcases and case studies. |
+| **Personal portfolio** | A full redesign is planned, with project showcases and case studies. |
 
 ## 🛠️ Tech stack
 
