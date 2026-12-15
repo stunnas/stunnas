@@ -164,4 +164,4 @@ What I'm working on behind the scenes, and what's next. I'll link each one when 
 
 ### Enterprise
 
-<p><img src="https://img.shields.io/badge/Blue%20Yonder%20WMS-005EB8?style=for-the-badge" alt="Blue Yonder WMS"> <img src="https://img.shields.io/badge/MOCA-005EB8?style=for-the-badge" alt="MOCA"> <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"></p>
+<p><img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"> <img src="https://img.shields.io/badge/Blue%20Yonder%20WMS-005EB8?style=for-the-badge" alt="Blue Yonder WMS"></p>
